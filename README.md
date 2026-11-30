@@ -1,31 +1,52 @@
 # Yashnarbek Kudratov
 
-**Industrial Integrator · CNC & CAD/CAM Automation · Founder of U-HUB**
+**Engineering · Technology · Digital Art**
 
-I work where furniture manufacturing meets software. At EMAN I connect HOMAG machines,
-Tapio, SmartWOP, woodWOP and Alphacam into production workflows: CNC machining, nesting,
-drilling, edge banding and BOM-driven planning. I build tools that take a furniture design
-all the way to manufacturing data.
+Exploring the intersection of engineering, technology, and digital art.
 
-My background is 3D (Maya, 3ds Max, ZBrush, Substance Painter, Unreal Engine, Fusion 360).
-I design the architecture and product logic of my projects and build them with AI-assisted
-development. Currently learning Python and robotics simulation.
+My background spans industrial software, CAD/CAM automation, technical art, and real-time 3D visualization. I am interested in building practical engineering systems that connect the physical and digital worlds.
 
-## Projects
+## Areas of Focus
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **U-HUB** | Parametric furniture engineering platform: cabinet design → validation → BOM → manufacturing data, with a 3D editor | React, TypeScript, Three.js, FastAPI, PostgreSQL · *private, demo on request* |
-| **[HUB-Mobile](https://github.com/SanzioCG/HUB-Mobile)** | Mobile viewer for U-HUB projects with AR (door and drawer animation in AR) | Expo, React Native, Three.js |
-| **FRENTE CAD** | Desktop CAD/CAM for furniture facades: parametric models, nesting, toolpaths, CNC output for Rover and Excitech | C++20, Qt 6 · *private, demo on request* |
-| **Dafna Configurator** | Touchscreen furniture configurator for showroom kiosks | React, TypeScript, Three.js |
+- Industrial Software & Manufacturing Automation
+- Robotics, Digital Twins & Simulation
+- Real-Time 3D & OpenUSD
+- Technical Art & Procedural Workflows
+- Software Development & Engineering Systems
 
-## Tools
+## Selected Projects
 
-**Manufacturing:** HOMAG · woodWOP · SmartWOP · Tapio · Alphacam · Excitech CNC · G-code / MPR
-**Software:** TypeScript · React · Three.js · Python (FastAPI) · C++ / Qt · PostgreSQL · Git
-**3D / CAD:** Maya · 3ds Max · Fusion 360 · AutoCAD · ZBrush · Substance Painter · Unreal Engine
+| Project | Focus |
+| :--- | :--- |
+| **RUG** | Robotics & Digital Twin Research |
+| **U-HUB** | Parametric Furniture Engineering |
+| **U-HUB Mobile** | Mobile Visualization & AR |
+| **FrenteCAD** | Parametric CAD/CAM |
+| **GIRIX** | Manufacturing Execution Systems |
+| **DAFNA Configurator** | Interactive Product Configuration |
 
-## Contact
+## Technology & Tools
 
-Tashkent, Uzbekistan
+**Software & Engineering**
+
+Python · C++ · Qt · QML · TypeScript · React · Git · OpenUSD
+
+**3D & Graphics**
+
+Autodesk Maya · ZBrush · Houdini · Unreal Engine · Substance 3D Painter · Fusion 360
+
+**Industrial Technologies**
+
+HOMAG · woodWOP · SmartWOP · Tapio · Alphacam · CAD/CAM · CNC
+
+## Currently Exploring
+
+OpenUSD, NVIDIA Omniverse, robotics simulation, Python, C++ and advanced engineering workflows.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/yashnarbek-kudratov-bbb7311aa)
+
+---
+
+Engineering · Technology · Digital Art
